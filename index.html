@@ -1,0 +1,74 @@
+<!DOCTY  PE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <h1 class="title">📸 Image Gallery</h1>
+
+  <div class="filters">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('animals')">Animals</button>
+    <button onclick="filterImages('cities')">Cities</button>
+  </div>
+
+  
+  <div class="gallery">
+    <div class="image nature">
+      <img src="N1.jpeg" onclick="openLightbox(this)">
+    </div>
+    <div class="image nature">
+      <img src="N2.jpeg" onclick="openLightbox(this)">
+    </div>
+    <div class="image nature">
+      <img src="N3.jpeg" onclick="openLightbox(this)">
+    </div>
+    <div class="image nature">
+      <img src="N4.jpeg" onclick="openLightbox(this)">
+    </div>
+    <div class="image animals">
+      <img src="A1.jpeg" onclick="openLightbox(this)">
+    </div>
+    <div class="image animals">
+      <img src="A2.jpeg" onclick="openLightbox(this)">
+    </div>
+    <div class="image animals">
+      <img src="A3.jpeg" onclick="openLightbox(this)">
+    </div>
+    <div class="image animals">
+      <img src="A4.jpeg" onclick="openLightbox(this)">
+    </div>
+    <div class="image cities">
+      <img src="C1.jpeg" onclick="openLightbox(this)">
+    </div>
+    <div class="image cities">
+      <img src="C2.jpeg" onclick="openLightbox(this)">
+    </div>
+    <div class="image cities">
+      <img src="C3.jpeg" onclick="openLightbox(this)">
+    </div>
+    <div class="image cities">
+      <img src="C4.jpeg" onclick="openLightbox(this)">
+    </div>
+  </div>
+
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <span class="close" onclick="closeLightbox()">&times;</span>
+    <img class="lightbox-content" id="lightbox-img">
+    <button class="prev" onclick="changeImage(-1)">&#10094;</button>
+    <button class="next" onclick="changeImage(1)">&#10095;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
